@@ -1,0 +1,4 @@
+#ifndef _DIAGSERVECDD_H
+#define _DIAGSERVECDD_H
+
+#endif /* _DIAGSERVECDD_H */

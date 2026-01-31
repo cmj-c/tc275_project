@@ -1,0 +1,531 @@
+﻿[18:43:18] INFO   ----> Process of diagnostic specification
+[18:43:18] INFO   DDM-Version: 16.1.0 (Release)
+[18:43:18] INFO   Importing ODX file C:\Users\kongx\Desktop\Source\Workspace\Proj_Tc275\Proj_Config\Bsw_Config\Cfg\DBC\ABS_ESP-Example.cdd, ECU: ABS_ESP, variant: BaseVariant
+[18:43:18] INFO   Selecting ECU 'ABS_ESP'  Variant 'BaseVariant'  Protocol UDS.
+[18:43:18] WARN   Diagnostic OEM 'Vector' differs from OEM 'Unknown' in 'C:\Users\kongx\Desktop\Source\Workspace\Proj_Tc275\Proj_Config\Bsw_Config\Cfg\DBC\ABS_ESP-Example.cdd'.
+[18:43:18] INFO   Selecting Manufacturer 'Vector'.
+[18:43:18] INFO   'Vector' was selected and 'unspecified' was detected.
+[18:43:18] INFO   Importing Database information.
+[18:43:18] INFO   ----> Importing Variants
+[18:43:18] INFO   <---- Importing Variants
+[18:43:18] INFO   ----> Importing StateGroups
+[18:43:18] INFO   Importing StateMachine information.
+[18:43:18] INFO   <---- Importing StateGroups
+[18:43:18] INFO   ----> Importing Services
+[18:43:18] INFO   Importing Service '1001'.
+[18:43:18] INFO   Importing Service '1002'.
+[18:43:18] INFO   Importing Service '1003'.
+[18:43:18] INFO   Importing Service '1101'.
+[18:43:18] INFO   Importing Service '1103'.
+[18:43:18] INFO   Importing Service '14'.
+[18:43:18] INFO   Importing Service '1901'.
+[18:43:18] INFO   Importing Service '1902'.
+[18:43:18] INFO   Importing Service '1904'.
+[18:43:18] INFO   Importing Service '1906'.
+[18:43:18] INFO   Importing Service '190A'.
+[18:43:18] INFO   Importing Service '220110'.
+[18:43:18] INFO   Importing Service '22F189'.
+[18:43:18] INFO   Importing Service '22F18C'.
+[18:43:18] INFO   Importing Service '22F190'.
+[18:43:18] INFO   Importing Service '22F191'.
+[18:43:18] INFO   Importing Service '22F192'.
+[18:43:18] INFO   Importing Service '22F194'.
+[18:43:18] INFO   Importing Service '22F198'.
+[18:43:18] INFO   Importing Service '2701'.
+[18:43:18] INFO   Importing Service '2702'.
+[18:43:18] INFO   Importing Service '2800'.
+[18:43:18] INFO   Importing Service '2803'.
+[18:43:18] INFO   Importing Service '2EF189'.
+[18:43:18] INFO   Importing Service '2EF18C'.
+[18:43:18] INFO   Importing Service '2EF190'.
+[18:43:18] INFO   Importing Service '2EF191'.
+[18:43:18] INFO   Importing Service '2EF192'.
+[18:43:18] INFO   Importing Service '2EF194'.
+[18:43:18] INFO   Importing Service '2EF198'.
+[18:43:18] INFO   Importing Service '2F011001'.
+[18:43:18] INFO   Importing Service '2F011003'.
+[18:43:18] INFO   Importing Service '31010100'.
+[18:43:18] INFO   Importing Service '31030100'.
+[18:43:18] INFO   Importing Service '3E00'.
+[18:43:18] INFO   Importing Service '8501'.
+[18:43:18] INFO   Importing Service '8502'.
+[18:43:18] INFO   <---- Importing Services
+[18:43:18] INFO   ----> Importing FaultMemory
+[18:43:18] INFO   Importing FaultMemory.
+[18:43:18] WARN   Could not extract DTC format.
+[18:43:18] INFO   <---- Importing FaultMemory
+[18:43:18] INFO   ----> Importing FreezeFrame
+[18:43:18] INFO   <---- Importing FreezeFrame
+[18:43:18] INFO   ----> Importing DiagSettings
+[18:43:18] INFO   Importing DiagSettings
+[18:43:18] INFO   <---- Importing DiagSettings
+[18:43:18] INFO   ----> Importing DataCompProps
+[18:43:18] INFO   <---- Importing DataCompProps
+[18:43:18] INFO   ODX Import finished successfully.
+[18:43:18] INFO   Shaping imported model for diagnostic OEM 'Vector'
+[18:43:18] INFO   Adding shaper script to remove freeze frame 0x00
+[18:43:18] INFO   >>>>>>>>>>>>>>>> SHAPING preparation >>>>>>>>>>>>>>>>
+[18:43:18] INFO   <<<<<<<<<<<<<<<< SHAPING ready after 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> SHAPING started >>>>>>>>>>>>>>>>
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep ServiceSelection >>>>>>>>>>>>>>>>
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep ServiceSelection( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep DataPreparation >>>>>>>>>>>>>>>>
+[18:43:18] NOTE     - Shape Data Comp Collections
+[18:43:18] INFO   At Ecu 
+[18:43:18] INFO     - Fix Unsigned Boolean
+[18:43:18] INFO     - Convert XInt24/XInt64 to Byte-Array
+[18:43:18] INFO     - Set Compu-Scale Symbols
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep DataPreparation( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep ServiceDefinition >>>>>>>>>>>>>>>>
+[18:43:18] INFO   Finding duplicated services... 
+[18:43:18] INFO   Destroying duplicated services... 
+[18:43:18] INFO   At Service 0x22 
+[18:43:18] INFO     - combination of subservices changed from unsupported  to supported.
+[18:43:18] INFO   At Service 0x22 SubService 0x110 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0x110 Switches_Read_1
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0x110 Switches_Read_1
+[18:43:18] INFO   At Service 0x22 SubService 0xf189 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf189 Software_Version_Read
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf189 Software_Version_Read
+[18:43:18] INFO   At Service 0x22 SubService 0xf18c 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf18c Serial_Number_Read
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf18c Serial_Number_Read
+[18:43:18] INFO   At Service 0x22 SubService 0xf190 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf190 VIN_Read
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf190 VIN_Read
+[18:43:18] INFO   At Service 0x22 SubService 0xf191 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf191 Hardware_Part_Number_Read
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf191 Hardware_Part_Number_Read
+[18:43:18] INFO   At Service 0x22 SubService 0xf192 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf192 Hardware_Supplier_Identification_Read
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf192 Hardware_Supplier_Identification_Read
+[18:43:18] INFO   At Service 0x22 SubService 0xf194 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf194 Software_Supplier_Identification_Read
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf194 Software_Supplier_Identification_Read
+[18:43:18] INFO   At Service 0x22 SubService 0xf198 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf198 Fingerprint_Read
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x22 0xf198 Fingerprint_Read
+[18:43:18] INFO   At Service 0x2e SubService 0xf189 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf189 Software_Version_Write
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf189 Software_Version_Write
+[18:43:18] INFO   At Service 0x2e SubService 0xf18c 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf18c Serial_Number_Write
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf18c Serial_Number_Write
+[18:43:18] INFO   At Service 0x2e SubService 0xf190 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf190 VIN_Write
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf190 VIN_Write
+[18:43:18] INFO   At Service 0x2e SubService 0xf191 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf191 Hardware_Part_Number_Write
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf191 Hardware_Part_Number_Write
+[18:43:18] INFO   At Service 0x2e SubService 0xf192 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf192 Hardware_Supplier_Identification_Write
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf192 Hardware_Supplier_Identification_Write
+[18:43:18] INFO   At Service 0x2e SubService 0xf194 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf194 Software_Supplier_Identification_Write
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf194 Software_Supplier_Identification_Write
+[18:43:18] INFO   At Service 0x2e SubService 0xf198 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf198 Fingerprint_Write
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RecordDataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2e 0xf198 Fingerprint_Write
+[18:43:18] INFO   At Service 0x2f SubService 0x110 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [DataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2f 0x110 0x1 Switches_Reset
+[18:43:18] INFO     - Applying service definition shaping to protocol component [DataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2f 0x110 0x1 Switches_Reset
+[18:43:18] INFO   At Service 0x2f SubService 0x110 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [DataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2f 0x110 0x3 Switches_Set
+[18:43:18] INFO     - Applying service definition shaping to protocol component [DataIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x2f 0x110 0x3 Switches_Set
+[18:43:18] INFO   At Service 0x31 SubService 0x1 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RoutineIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x31 0x1 0x100 ECU_Check_Start
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RoutineIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x31 0x1 0x100 ECU_Check_Start
+[18:43:18] INFO   At Service 0x31 SubService 0x3 
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RoutineIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x31 0x3 0x100 ECU_Check_Results
+[18:43:18] INFO     - Applying service definition shaping to protocol component [RoutineIdentifier]
+[18:43:18] INFO     - Service has now new definition: 0x31 0x3 0x100 ECU_Check_Results
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep ServiceDefinition( completed in 0.015s (15ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep DataDefinition >>>>>>>>>>>>>>>>
+[18:43:18] INFO   Service: 0x2e 0xf189 Software_Version_Write shared data components linked to: Service: 0x22 0xf189 Software_Version_Read !!!
+[18:43:18] INFO   Service: 0x2e 0xf18c Serial_Number_Write shared data components linked to: Service: 0x22 0xf18c Serial_Number_Read !!!
+[18:43:18] INFO   Service: 0x2e 0xf190 VIN_Write shared data components linked to: Service: 0x22 0xf190 VIN_Read !!!
+[18:43:18] INFO   Service: 0x2e 0xf191 Hardware_Part_Number_Write shared data components linked to: Service: 0x22 0xf191 Hardware_Part_Number_Read !!!
+[18:43:18] INFO   Service: 0x2e 0xf192 Hardware_Supplier_Identification_Write shared data components linked to: Service: 0x22 0xf192 Hardware_Supplier_Identification_Read !!!
+[18:43:18] INFO   Service: 0x2e 0xf194 Software_Supplier_Identification_Write shared data components linked to: Service: 0x22 0xf194 Software_Supplier_Identification_Read !!!
+[18:43:18] INFO   Service: 0x2e 0xf198 Fingerprint_Write shared data components linked to: Service: 0x22 0xf198 Fingerprint_Read !!!
+[18:43:18] NOTE     - Combine Pid Parameters
+[18:43:18] NOTE     - Building Service Dids
+[18:43:18] NOTE     - Building Routines
+[18:43:18] NOTE     -  + Routine 'ECU_Check' created
+[18:43:18] NOTE     - Shape Routine Parameter Names
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep DataDefinition( completed in 0.016s (16ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep DataIdentifier >>>>>>>>>>>>>>>>
+[18:43:18] INFO   At Did 0xf190 - 'VIN' 
+[18:43:18] INFO     - Set DID property 'IsVIN' to 'true'
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep DataIdentifier( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep Service >>>>>>>>>>>>>>>>
+[18:43:18] INFO   At Service 0x10 
+[18:43:18] INFO     - Qualifier changed from 'DefaultSession_Start' to 'DiagSessionControl'
+[18:43:18] INFO     - Service action qualifier set to 'SessionControl'
+[18:43:18] INFO   At Service 0x10 SubService 0x1 
+[18:43:18] INFO     - SubService action qualifier set to 'StartSession'
+[18:43:18] INFO   At Service 0x10 SubService 0x2 
+[18:43:18] INFO     - SubService action qualifier set to 'StartSession'
+[18:43:18] INFO   At Service 0x10 SubService 0x3 
+[18:43:18] INFO     - SubService action qualifier set to 'StartSession'
+[18:43:18] INFO   At Service 0x10 SubService 0x1 
+[18:43:18] INFO     - Qualifier changed from 'DefaultSession_Start' to 'Default'
+[18:43:18] INFO   At Service 0x10 SubService 0x2 
+[18:43:18] INFO     - Qualifier changed from 'ProgrammingSession_Start' to 'Programming'
+[18:43:18] INFO   At Service 0x10 SubService 0x3 
+[18:43:18] INFO     - Qualifier changed from 'ExtendedDiagnosticSession_Start' to 'Extended'
+[18:43:18] INFO   At Service 0x11 
+[18:43:18] INFO     - Qualifier changed from 'HardReset_Reset' to 'EcuReset'
+[18:43:18] INFO   At Service 0x11 SubService 0x1 
+[18:43:18] INFO     - SubService action qualifier set to 'EcuReset'
+[18:43:18] INFO   At Service 0x11 SubService 0x3 
+[18:43:18] INFO     - SubService action qualifier set to 'EcuReset'
+[18:43:18] INFO   At Service 0x11 SubService 0x1 
+[18:43:18] INFO     - Qualifier changed from 'HardReset_Reset' to 'Hard'
+[18:43:18] INFO   At Service 0x11 SubService 0x3 
+[18:43:18] INFO     - Qualifier changed from 'SoftReset_Reset' to 'Soft'
+[18:43:18] INFO   At Service 0x14 
+[18:43:18] INFO     - Qualifier changed from 'FaultMemory_Clear' to 'ClearDiagInfo'
+[18:43:18] INFO   At Service 0x14 SubService 
+[18:43:18] INFO     - SubService action qualifier set to 'Clear'
+[18:43:18] INFO     - Qualifier changed from 'FaultMemory_Clear' to 'ClearDiagInfo'
+[18:43:18] INFO   At Service 0x19 
+[18:43:18] INFO     - Qualifier changed from 'FaultMemory_ReadAllIdentified' to 'ReadDtcInfo'
+[18:43:18] INFO   At Service 0x19 SubService 0x2 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDtc'
+[18:43:18] INFO   At Service 0x19 SubService 0x1 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDtc'
+[18:43:18] INFO   At Service 0x19 SubService 0x4 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDtc'
+[18:43:18] INFO   At Service 0x19 SubService 0x6 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDtc'
+[18:43:18] INFO   At Service 0x19 SubService 0xa 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDtc'
+[18:43:18] INFO   At Service 0x19 SubService 0x1 
+[18:43:18] INFO     - Qualifier changed from 'FaultMemory_ReadNumber' to 'RNODTCBSM'
+[18:43:18] INFO   At Service 0x19 SubService 0x2 
+[18:43:18] INFO     - Qualifier changed from 'FaultMemory_ReadAllIdentified' to 'RDTCBSM'
+[18:43:18] INFO   At Service 0x19 SubService 0x4 
+[18:43:18] INFO     - Qualifier changed from 'FaultMemory_ReadEnvironmentData' to 'RDTCSSBDTC'
+[18:43:18] INFO   At Service 0x19 SubService 0x6 
+[18:43:18] INFO     - Qualifier changed from 'FaultMemory_Read_extended_data' to 'RDTCEDRBDN'
+[18:43:18] INFO   At Service 0x19 SubService 0xa 
+[18:43:18] INFO     - Qualifier changed from 'FaultMemory_ReadAllSupported' to 'RSUPDTC'
+[18:43:18] INFO   At Service 0x22 
+[18:43:18] INFO     - Spec changed from '8' to 'Other'(12)
+[18:43:18] INFO     - Qualifier changed from 'Switches_Read_1' to 'ReadDataById'
+[18:43:18] INFO     - Service action qualifier set to 'Read'
+[18:43:18] INFO   At Service 0x22 SubService 0x110 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDid'
+[18:43:18] INFO   At Service 0x22 SubService 0xf189 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDid'
+[18:43:18] INFO   At Service 0x22 SubService 0xf18c 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDid'
+[18:43:18] INFO   At Service 0x22 SubService 0xf190 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDid'
+[18:43:18] INFO   At Service 0x22 SubService 0xf191 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDid'
+[18:43:18] INFO   At Service 0x22 SubService 0xf192 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDid'
+[18:43:18] INFO   At Service 0x22 SubService 0xf194 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDid'
+[18:43:18] INFO   At Service 0x22 SubService 0xf198 
+[18:43:18] INFO     - SubService action qualifier set to 'ReadDid'
+[18:43:18] INFO   At Service 0x27 
+[18:43:18] INFO     - Qualifier changed from 'SeedLevel1_Request' to 'SecurityAccess'
+[18:43:18] INFO     - Service action qualifier set to 'SecurityAccess'
+[18:43:18] INFO   At Service 0x27 SubService 0x2 
+[18:43:18] INFO     - SubService action qualifier set to 'SendKey'
+[18:43:18] INFO   At Service 0x27 SubService 0x1 
+[18:43:18] INFO     - SubService action qualifier set to 'GetSeed'
+[18:43:18] INFO   At Service 0x28 
+[18:43:18] INFO     - Qualifier changed from 'EnableRxAndEnableTx_Control' to 'CommunicationControl'
+[18:43:18] INFO   At Service 0x28 SubService 0x0 
+[18:43:18] INFO     - SubService action qualifier set to 'CommCtrl'
+[18:43:18] INFO   At Service 0x28 SubService 0x3 
+[18:43:18] INFO     - SubService action qualifier set to 'CommCtrl'
+[18:43:18] INFO   At Service 0x28 SubService 0x0 
+[18:43:18] INFO     - Qualifier changed from 'EnableRxAndEnableTx_Control' to 'EnableRxAndTx'
+[18:43:18] INFO   At Service 0x28 SubService 0x3 
+[18:43:18] INFO     - Qualifier changed from 'DisableRxAndDisableTx_Control' to 'DisableRxAndTx'
+[18:43:18] INFO   At Service 0x2e 
+[18:43:18] INFO     - Qualifier changed from 'Software_Version_Write' to 'WriteDataById'
+[18:43:18] INFO     - Service action qualifier set to 'Write'
+[18:43:18] INFO   At Service 0x2e SubService 0xf189 
+[18:43:18] INFO     - SubService action qualifier set to 'WriteDid'
+[18:43:18] INFO   At Service 0x2e SubService 0xf18c 
+[18:43:18] INFO     - SubService action qualifier set to 'WriteDid'
+[18:43:18] INFO   At Service 0x2e SubService 0xf190 
+[18:43:18] INFO     - SubService action qualifier set to 'WriteDid'
+[18:43:18] INFO   At Service 0x2e SubService 0xf191 
+[18:43:18] INFO     - SubService action qualifier set to 'WriteDid'
+[18:43:18] INFO   At Service 0x2e SubService 0xf192 
+[18:43:18] INFO     - SubService action qualifier set to 'WriteDid'
+[18:43:18] INFO   At Service 0x2e SubService 0xf194 
+[18:43:18] INFO     - SubService action qualifier set to 'WriteDid'
+[18:43:18] INFO   At Service 0x2e SubService 0xf198 
+[18:43:18] INFO     - SubService action qualifier set to 'WriteDid'
+[18:43:18] INFO   At Service 0x2f 
+[18:43:18] INFO     - Qualifier changed from 'Switches_Reset' to 'IoControlById'
+[18:43:18] INFO     - Service action qualifier set to 'IoCtrl'
+[18:43:18] INFO   At Service 0x2f SubService 0x110 0x1 
+[18:43:18] INFO     - SubService action qualifier set to 'IoCtrlRstToDefault'
+[18:43:18] INFO   At Service 0x2f SubService 0x110 0x3 
+[18:43:18] INFO     - SubService action qualifier set to 'IoCtrlShortTermAdj'
+[18:43:18] INFO   At Service 0x31 
+[18:43:18] INFO     - Qualifier changed from 'ECU_Check_Start' to 'RoutineControl'
+[18:43:18] INFO   At Service 0x31 SubService 0x1 
+[18:43:18] INFO     - SubService action qualifier set to 'RtnCtrlStart'
+[18:43:18] INFO   At Service 0x31 SubService 0x3 
+[18:43:18] INFO     - SubService action qualifier set to 'RtnCtrlReqRes'
+[18:43:18] INFO   At Service 0x3e 
+[18:43:18] INFO     - Qualifier changed from 'TesterPresent_Send' to 'TesterPresent'
+[18:43:18] INFO   At Service 0x3e SubService 0x0 
+[18:43:18] INFO     - SubService action qualifier set to 'Send'
+[18:43:18] INFO     - Qualifier changed from 'TesterPresent_Send' to 'TesterPresent'
+[18:43:18] INFO   At Service 0x85 
+[18:43:18] INFO     - Spec changed from '8' to 'FaultMemory'(2)
+[18:43:18] INFO     - Qualifier changed from 'DTC_Setting_Mode_On_Send' to 'ControlDtcSetting'
+[18:43:18] INFO   At Service 0x85 SubService 0x1 
+[18:43:18] INFO     - SubService action qualifier set to 'ControlDtcSetting'
+[18:43:18] INFO   At Service 0x85 SubService 0x2 
+[18:43:18] INFO     - SubService action qualifier set to 'ControlDtcSetting'
+[18:43:18] INFO   At Service 0x85 SubService 0x1 
+[18:43:18] INFO     - Qualifier changed from 'DTC_Setting_Mode_On_Send' to 'Enable'
+[18:43:18] INFO   At Service 0x85 SubService 0x2 
+[18:43:18] INFO     - Qualifier changed from 'DTC_Setting_Mode_Off_Send' to 'Disable'
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep Service( completed in 0.016s (16ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep StateMachine >>>>>>>>>>>>>>>>
+[18:43:18] INFO   At Ecu 
+[18:43:18] INFO     - Session 'Default' does not have any P2 timings! Created default P2: 50ms
+[18:43:18] INFO     - Session 'Default' does not have any P2Ex timings! Created default P2Ex: 5000ms
+[18:43:18] INFO     - Session 'Programming' does not have any P2 timings! Created default P2: 50ms
+[18:43:18] INFO     - Session 'Programming' does not have any P2Ex timings! Created default P2Ex: 5000ms
+[18:43:18] INFO     - Session 'Extended' does not have any P2 timings! Created default P2: 50ms
+[18:43:18] INFO     - Session 'Extended' does not have any P2Ex timings! Created default P2Ex: 5000ms
+[18:43:18] NOTE     - Building Diagnostic Sessions
+[18:43:18] NOTE     -  + Session 'Default' created
+[18:43:18] NOTE     -  + Session 'Programming' created
+[18:43:18] NOTE     -  + Session 'Extended' created
+[18:43:18] NOTE     - Building Diagnostic Securities
+[18:43:18] NOTE     -  + Security 'UnlockedL1' created
+[18:43:18] NOTE     - Building Access Conditions
+[18:43:18] NOTE     -  + Access Cond '|' created
+[18:43:18] NOTE     -  + Access Cond '02;03|' created
+[18:43:18] NOTE     -  + Access Cond '01;03|' created
+[18:43:18] NOTE     - Building Access Conditions - finshed
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep StateMachine( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep StateMachine2 >>>>>>>>>>>>>>>>
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep StateMachine2( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep Settings >>>>>>>>>>>>>>>>
+[18:43:18] INFO   At Ecu 'ABS_ESP' 
+[18:43:18] INFO     - Set 'periodic rate slow' to default '1000'
+[18:43:18] INFO     - Set 'periodic rate medium' to default '100'
+[18:43:18] INFO     - Set 'periodic rate fast' to default '20'
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep Settings( completed in 0.015s (15ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep FaultMemory >>>>>>>>>>>>>>>>
+[18:43:18] NOTE     - Building Diagnostic Event Memories
+[18:43:18] INFO   At Ecu 
+[18:43:18] INFO     -  + Event-Memory 'PrimaryMemory' created
+[18:43:18] ERROR  At DTC 0x401001 
+[18:43:18] ERROR    - No value found for DTC property 'Qualifier' in attr(s) 'DTC_SHORTNAME'
+[18:43:18] INFO     - Set DTC-Prop 'Qualifier' to 'DTC_0x401001'
+[18:43:18] INFO     - Set DTC-Prop 'DtcType' to default 'Fault'
+[18:43:18] INFO     - Add to 'EventMemory' value(s) 'Primary'
+[18:43:18] ERROR  At DTC 0x401003 
+[18:43:18] ERROR    - No value found for DTC property 'Qualifier' in attr(s) 'DTC_SHORTNAME'
+[18:43:18] INFO     - Set DTC-Prop 'Qualifier' to 'DTC_0x401003'
+[18:43:18] INFO     - Set DTC-Prop 'DtcType' to default 'Fault'
+[18:43:18] INFO     - Add to 'EventMemory' value(s) 'Primary'
+[18:43:18] ERROR  At DTC 0x402001 
+[18:43:18] ERROR    - No value found for DTC property 'Qualifier' in attr(s) 'DTC_SHORTNAME'
+[18:43:18] INFO     - Set DTC-Prop 'Qualifier' to 'DTC_0x402001'
+[18:43:18] INFO     - Set DTC-Prop 'DtcType' to default 'Fault'
+[18:43:18] INFO     - Add to 'EventMemory' value(s) 'Primary'
+[18:43:18] ERROR  At DTC 0x402002 
+[18:43:18] ERROR    - No value found for DTC property 'Qualifier' in attr(s) 'DTC_SHORTNAME'
+[18:43:18] INFO     - Set DTC-Prop 'Qualifier' to 'DTC_0x402002'
+[18:43:18] INFO     - Set DTC-Prop 'DtcType' to default 'Fault'
+[18:43:18] INFO     - Add to 'EventMemory' value(s) 'Primary'
+[18:43:18] ERROR  At DTC 0x403001 
+[18:43:18] ERROR    - No value found for DTC property 'Qualifier' in attr(s) 'DTC_SHORTNAME'
+[18:43:18] INFO     - Set DTC-Prop 'Qualifier' to 'DTC_0x403001'
+[18:43:18] INFO     - Set DTC-Prop 'DtcType' to default 'Fault'
+[18:43:18] INFO     - Add to 'EventMemory' value(s) 'Primary'
+[18:43:18] ERROR  At DTC 0xc02287 
+[18:43:18] ERROR    - No value found for DTC property 'Qualifier' in attr(s) 'DTC_SHORTNAME'
+[18:43:18] INFO     - Set DTC-Prop 'Qualifier' to 'DTC_0xc02287'
+[18:43:18] INFO     - Set DTC-Prop 'DtcType' to default 'Fault'
+[18:43:18] INFO     - Add to 'EventMemory' value(s) 'Primary'
+[18:43:18] ERROR  At DTC 0xc02288 
+[18:43:18] ERROR    - No value found for DTC property 'Qualifier' in attr(s) 'DTC_SHORTNAME'
+[18:43:18] INFO     - Set DTC-Prop 'Qualifier' to 'DTC_0xc02288'
+[18:43:18] INFO     - Set DTC-Prop 'DtcType' to default 'Fault'
+[18:43:18] INFO     - Add to 'EventMemory' value(s) 'Primary'
+[18:43:18] INFO   At Faultmemory  
+[18:43:18] INFO     - Set fault memory property 'ssrUpdatable' to 'true'
+[18:43:18] INFO     - Set fault memory property 'ecgNaming' to 'singleElem'
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep FaultMemory( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep FaultMemory2 >>>>>>>>>>>>>>>>
+[18:43:18] NOTE     - Building DidSets. WWH-OBD supported: false
+[18:43:18] NOTE     - Building Events
+[18:43:18] INFO   At Faultmemory  SSR-Numeration is Null 
+[18:43:18] INFO     - Set fault memory property 'ssrNumeration' to 'calculated'
+[18:43:18] INFO   At Event 'DTC_0x401001_Event' EventKind is Null 
+[18:43:18] INFO     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0x401003_Event' EventKind is Null 
+[18:43:18] INFO     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0x402001_Event' EventKind is Null 
+[18:43:18] INFO     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0x402002_Event' EventKind is Null 
+[18:43:18] INFO     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0x403001_Event' EventKind is Null 
+[18:43:18] INFO     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0xc02287_Event' EventKind is Null 
+[18:43:18] INFO     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0xc02288_Event' EventKind is Null 
+[18:43:18] INFO     - Set Event-Prop 'EventKind' to 'SWC' using 'updatable'
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep FaultMemory2( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep FaultMemory3 >>>>>>>>>>>>>>>>
+[18:43:18] INFO   At DTC 0x401001 SsrNumeration: calculated MaxSsrCount: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'MaxSsrCount' to '2'
+[18:43:18] INFO   At DTC 0x401003 SsrNumeration: calculated MaxSsrCount: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'MaxSsrCount' to '2'
+[18:43:18] INFO   At DTC 0x402001 SsrNumeration: calculated MaxSsrCount: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'MaxSsrCount' to '2'
+[18:43:18] INFO   At DTC 0x402002 SsrNumeration: calculated MaxSsrCount: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'MaxSsrCount' to '2'
+[18:43:18] INFO   At DTC 0x403001 SsrNumeration: calculated MaxSsrCount: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'MaxSsrCount' to '2'
+[18:43:18] INFO   At DTC 0xc02287 SsrNumeration: calculated MaxSsrCount: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'MaxSsrCount' to '2'
+[18:43:18] INFO   At DTC 0xc02288 SsrNumeration: calculated MaxSsrCount: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'MaxSsrCount' to '2'
+[18:43:18] INFO   At Event 'DTC_0x401001_Event' Microsar: true OpCycle is Null 
+[18:43:18] INFO     - Set Event-Prop 'OpCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At Event 'DTC_0x401003_Event' Microsar: true OpCycle is Null 
+[18:43:18] INFO     - Set Event-Prop 'OpCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At Event 'DTC_0x402001_Event' Microsar: true OpCycle is Null 
+[18:43:18] INFO     - Set Event-Prop 'OpCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At Event 'DTC_0x402002_Event' Microsar: true OpCycle is Null 
+[18:43:18] INFO     - Set Event-Prop 'OpCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At Event 'DTC_0x403001_Event' Microsar: true OpCycle is Null 
+[18:43:18] INFO     - Set Event-Prop 'OpCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At Event 'DTC_0xc02287_Event' Microsar: true OpCycle is Null 
+[18:43:18] INFO     - Set Event-Prop 'OpCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At Event 'DTC_0xc02288_Event' Microsar: true OpCycle is Null 
+[18:43:18] INFO     - Set Event-Prop 'OpCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep FaultMemory3( completed in 0.016s (16ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep FaultMemory4 >>>>>>>>>>>>>>>>
+[18:43:18] INFO   At Event 'DTC_0x401001_Event' DebounceType is Null 
+[18:43:18] INFO     - Set Event-Prop 'DebounceType' to 'Internal' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0x401003_Event' DebounceType is Null 
+[18:43:18] INFO     - Set Event-Prop 'DebounceType' to 'Internal' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0x402001_Event' DebounceType is Null 
+[18:43:18] INFO     - Set Event-Prop 'DebounceType' to 'Internal' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0x402002_Event' DebounceType is Null 
+[18:43:18] INFO     - Set Event-Prop 'DebounceType' to 'Internal' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0x403001_Event' DebounceType is Null 
+[18:43:18] INFO     - Set Event-Prop 'DebounceType' to 'Internal' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0xc02287_Event' DebounceType is Null 
+[18:43:18] INFO     - Set Event-Prop 'DebounceType' to 'Internal' using 'updatable'
+[18:43:18] INFO   At Event 'DTC_0xc02288_Event' DebounceType is Null 
+[18:43:18] INFO     - Set Event-Prop 'DebounceType' to 'Internal' using 'updatable'
+[18:43:18] INFO   At DTC 0x401001 Microsar: true AgingCycle: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'AgingCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At DTC 0x401003 Microsar: true AgingCycle: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'AgingCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At DTC 0x402001 Microsar: true AgingCycle: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'AgingCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At DTC 0x402002 Microsar: true AgingCycle: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'AgingCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At DTC 0x403001 Microsar: true AgingCycle: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'AgingCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At DTC 0xc02287 Microsar: true AgingCycle: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'AgingCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   At DTC 0xc02288 Microsar: true AgingCycle: NULL 
+[18:43:18] INFO     - Set DTC-Prop 'AgingCycle' to 'DEM_POWER' using 'Power'
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep FaultMemory4( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep FaultMemory5 >>>>>>>>>>>>>>>>
+[18:43:18] INFO   At Ecu 'ABS_ESP' 
+[18:43:18] INFO     - Merging Debounce Algorithms
+[18:43:18] INFO        - Algorithm 'DTC_0x401001_DebounceAlgorithmProperties' has 6 dublicate(s)
+[18:43:18] INFO     - Merging Operation Cycles
+[18:43:18] INFO     - Merging Warning Indicators
+[18:43:18] INFO     - Merging Enable/Storage Conditions
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep FaultMemory5( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep Obd >>>>>>>>>>>>>>>>
+[18:43:18] NOTE     - Building OBD Service Pids
+[18:43:18] NOTE     - Building OBD Service Monitor Identifier
+[18:43:18] NOTE     - Building OBD Service Rids
+[18:43:18] NOTE     - Building OBD Service Vehicle Infos
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep Obd( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   >>>>>>>>>>>>>>>> ShapingStep CleanUp >>>>>>>>>>>>>>>>
+[18:43:18] INFO   <<<<<<<<<<<<<<<< ShapingStep CleanUp( completed in 0s (0ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   <<<<<<<<<<<<<<<< SHAPING finished after 0.078s (78ms) <<<<<<<<<<<<<<<<
+[18:43:18] INFO   Shaping AR-Export
+[18:43:18] INFO   ----> Shaping DescDataModel
+[18:43:18] INFO   ----> Shape service data
+[18:43:18] INFO   <---- Finished shaping service data
+[18:43:18] INFO   <---- Finished shaping DescDataModel 
+[18:43:18] INFO   Exporting ECUC module configurations to file: C:\Users\kongx\AppData\Local\Temp\DaVinci\Cfg-1896260\DiagnosticsImportService\1730630598312-0\DiagnosticsDescriptionData4571924548638829479.xml
+[18:43:18] INFO   ----> Create ECUC from imported diagnostic data.
+[18:43:18] NOTE   Using EcucEx-Parameter 'DemDidQualifierMode' = 'R19' (default)
+[18:43:18] NOTE   Using EcucEx-Parameter 'DcmQualifierMode' = 'R19' (default)
+[18:43:18] INFO   ----> STEP 1: Create ECUC model.
+[18:43:18] INFO   Creating Dcm module configuration...
+[18:43:18] INFO   Creating Dem module configuration...
+[18:43:18] INFO   <---- STEP 1: Finished.
+[18:43:18] INFO   ----> STEP 2: Postprocess created ECUC model.
+[18:43:18] INFO   ----> Decorate imported object qualifiers/shortnames
+[18:43:18] INFO   <---- Finished decorating qualifiers/shortnames
+[18:43:18] INFO   ----> Transform imported object qualifiers/shortnames to match AUTOSAR IDENTIFIER pattern restriction (except length limit)
+[18:43:18] INFO   <---- Finished transforming shortnames
+[18:43:18] INFO   ----> Ensure uniqueness of container shortnames within their scope
+[18:43:18] INFO   <---- Finished ensuring uniqueness of container shortnames
+[18:43:18] INFO   ----> Truncate shortnames whose length exceeds the 128 character limit for AUTOSAR shortnames
+[18:43:18] INFO   <---- Finished truncating shortnames
+[18:43:18] INFO   ----> Resolve reference parameters
+[18:43:18] INFO   <---- Finished resolving reference parameters
+[18:43:18] INFO   <---- STEP 2: Finished.
+[18:43:18] INFO   ----> STEP 3: Serialize ECUC model to XML.
+[18:43:18] INFO   <---- STEP 3: Finished.
+[18:43:18] INFO   <---- Finished creation of ECUC from imported diagnostic data.
+[18:43:18] INFO   <---- Process of diagnostic specification.
